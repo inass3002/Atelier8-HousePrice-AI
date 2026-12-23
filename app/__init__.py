@@ -1,0 +1,1 @@
+"""HousePrice AI application package."""
